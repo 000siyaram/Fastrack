@@ -1,0 +1,171 @@
+*{
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+}
+
+.w-full{
+    width: 100%;
+}
+
+.tob-main-header{
+    height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 24px;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    z-index: 30;
+    box-shadow: 2px 2px 4px gray;
+}
+
+  
+
+a{
+    text-decoration: none;
+}
+.tob-main-header nav{
+    display: flex;
+    gap: 20px;
+
+} 
+.tob-main-header nav button{
+    display: flex;
+    gap: 20px;
+    background-color: transparent;
+    border: none ;
+}
+.top{
+    background-color: rgb(241, 238, 238);
+    display: flex;
+    align-items: center;
+    gap:10px;
+    padding: 12px;
+}
+
+
+
+
+.saa {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    gap: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding-left: 50px;
+    width: 100%;
+    
+
+
+}
+
+.saa>p {
+    display: grid;
+    transform: translate(-50%, 600%) rotate(-90deg);
+    font-size: 60px;
+    margin-left: 30px;
+    height: 30px;
+    
+    
+}
+
+.im{
+   width: 250px;
+   height: 400px;
+   gap: 20px;
+}
+
+
+.in nav {
+    width: 100%;
+    height: 200px;
+}
+
+.what{
+    
+    display: flex;
+    padding: 12px 24px;
+    overflow: auto;
+    
+}
+
+.abcd{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding: 12px 24px;
+}
+
+.abcd figure{
+    position: relative;
+    
+}
+
+.arrow-wrapper{
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+  .arrow-wrapper div{
+    height:60px;
+    width: 90%;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }
+
+   .arrow-wrapper div svg{
+opacity: 0;
+   }
+   .arrow-wrapper:hover div h3{
+    text-align: right;
+    width: 100%;
+   }
+   .arrow-wrapper:hover div svg{
+opacity: 1;
+   }
+
+ .arrow{
+    height: 0px;
+    width: 0px;
+    border-top: 30px solid transparent;
+    border-bottom: 30px solid transparent;
+    border-left: 60px solid;
+}
+.photo{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.photo img{
+    width: 100%;
+}
+
+
+    
+
+
+
+
+    
+    
+    
+    
+
+
+ 
+
+
+
+
+
+
+
